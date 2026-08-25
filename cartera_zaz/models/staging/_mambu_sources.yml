@@ -1,0 +1,12 @@
+version: 2
+sources:
+  - name: mambu
+    schema: mambu   # match your actual schema name
+    tables:
+      - name: loan_account
+      - name: repayment
+      - name: loan_transaction
+      - name: activity
+      - name: field_change_item
+      - name: branch
+      # ... any other mambu tables already declared

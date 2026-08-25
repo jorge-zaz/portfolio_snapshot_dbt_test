@@ -1,0 +1,39 @@
+version: 2 
+sources: 
+  - name: gateway_personal_loan
+    schema: gateway_personal_loan
+    tables: 
+      - name: personal_loan
+      - name: personal_loan_request
+      - name: loan_consolidation_saga
+      - name: loan_consolidation_offer 
+
+  - name: gateway_business 
+    schema: gateway_business
+    tables: 
+      - name: transaction 
+      - name: transaction_request
+      - name: business 
+      - name: salesman 
+      - name: customer_card
+  - name: gateway_public
+    schema: gateway_public
+    tables: 
+      - name: client
+      - name: store 
+      - name: brand 
+      - name: client_card_validation 
+      - name: bank 
+      - name: geo_ent
+      - name: credit_lines
+  - name: vistas 
+    schema: vistas 
+    tables: 
+      - name: curp_state_codes
+  - name: gateway_logs
+    schema: gateway_logs
+    tables: 
+      - name: save_card_event
+      
+    
+      
